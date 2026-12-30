@@ -99,3 +99,14 @@ footer h4{color:#e8c87e;margin:0 0 8px}
 [dir=ltr] .toast{transform:translateX(-50%)}
 @media(max-width:900px){.heroin,.calc,.modal .cols{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.steps,.branches{grid-template-columns:repeat(2,1fr)}.navlinks{display:none}.footin{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:430px){.grid,.steps,.branches{grid-template-columns:1fr}.card img{height:230px}.logo h1{font-size:16px}.iconbtn{padding:7px 10px;font-size:13px}.certcard img{height:230px}.modal img.main{height:250px}section{padding-top:34px}}
+
+/* QA fixes 2026-12-30: tap targets + overlap */
+.iconbtn{min-height:44px;min-width:44px}
+.chip{min-height:44px}
+.qty button{width:40px;height:40px}
+.x{width:44px;height:44px}
+summary{padding:10px 0}
+footer .footin{padding-bottom:104px}
+.branch a,footer a{display:inline-block;padding:6px 0}
+input[type=range]{height:36px}
+.toast{z-index:70}

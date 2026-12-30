@@ -1,5 +1,5 @@
 "use client";
-import {useMemo,useState} from "react";
+import {useEffect,useMemo,useState} from "react";
 const PHONE="01122535555", WA="https://wa.me/201122535555";
 const IMG=id=>`/img/${id}.svg`;
 const PRODUCTS=[
@@ -23,7 +23,7 @@ en:{dir:"ltr",demo:"Demo concept — prices are estimated, not Eltaweel's offici
 };
 const fmt=n=>Math.round(n).toLocaleString("en-US");
 export default function Page(){
-const [lang,setLang]=useState("ar");const t=T[lang];const ar=lang==="ar";
+const [lang,setLang]=useState("ar");const t=T[lang];const ar=lang==="ar";useEffect(()=>{document.documentElement.lang=lang;document.documentElement.dir=t.dir},[lang,t.dir]);
 const [cat,setCat]=useState("all");const [sort,setSort]=useState("low");const [q,setQ]=useState("");
 const [cart,setCart]=useState([]);const [openCart,setOpenCart]=useState(false);const [view,setView]=useState(null);
 const [toast,setToast]=useState("");const [lookup,setLookup]=useState("");const [lookupErr,setLookupErr]=useState("");
